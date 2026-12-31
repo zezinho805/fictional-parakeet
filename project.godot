@@ -1,0 +1,13 @@
+; Godot project configuration
+; Starter configuration for GUARDIÕES: CIDADE PRISMA.
+
+config_version=5
+
+[application]
+config/name="GUARDIÕES: CIDADE PRISMA"
+config/description="Ação e aventura cooperativa de super-heróis em uma cidade 3D."
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
